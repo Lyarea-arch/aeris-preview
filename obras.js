@@ -214,6 +214,15 @@
       if (e.key === 'ArrowRight') move(1);
       if (e.key === 'ArrowLeft') move(-1);
     });
+    // Móvil: deslizar a izquierda/derecha cambia de foto (gesto horizontal claro, ≥ 40 px).
+    let x0 = null, y0 = 0;
+    dlg.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    dlg.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1);
+    });
     // Delegado: sirve para el carrusel y para la cuadrícula (que se redibuja al filtrar).
     document.addEventListener('click', (e) => {
       const btn = e.target.closest('.obra-gallery-btn');
