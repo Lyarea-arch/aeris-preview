@@ -20,6 +20,7 @@
       text: 'Un reto logístico y humano: grandes redes de conductos en cubierta y en el interior de las naves, con montaje a 15 m de altura. Una vez más, el equipo respondió con profesionalidad.',
       specs: '40.000 m² de chapa · 12.000 m² en aluminio · 9 ml de tubo circular · montaje a 15 m',
       ...gallery('automocion', 9), home: true },
+    { cat: 'Automoción', year: '2026', title: 'Gigafactoría de Automoción — conductos para climatizadores', place:'Zaragoza', text:'Fabricación de la red de conductos de chapa para los climatizadores de una gigafactoría de automoción: grandes secciones sobre estructura metálica, parte en aluminio.', specs:'5.000 m² de chapa · galvanizado · 3.000 m² de recubrimiento en aluminio', ...gallery('zaragoza', 12), home: true},
     { cat: 'Automoción', year: '', title: 'Nave de automoción en Navarra — climatización', place: 'Navarra',
       text: 'Climatización de una nave para la automoción en Navarra. Sin ninguna complicación: otro día en la oficina.',
       specs: 'Conducto circular helicoidal y rectangular · montaje en altura con plataformas elevadoras',
@@ -77,7 +78,6 @@
     { cat: 'Deportivo', year: '', title: 'Estadio Santiago Bernabéu — ventilación de la zona VIP', place: 'Madrid',
       text: 'Ventilación de la zona VIP del Estadio Santiago Bernabéu, del Real Madrid.',
       specs: '', art: 'rect' },
-    { cat: 'Automoción', year: '2026', title: 'Gigafactoría de Automoción — conductos para climatizadores', place:'Zaragoza', text:'Fabricación de la red de conductos de chapa para los climatizadores de una gigafactoría de automoción: grandes secciones sobre estructura metálica, parte en aluminio.', specs:'5.000 m² de chapa · galvanizado · 3.000 m² de recubrimiento en aluminio', ...gallery('zaragoza', 12), home: true},
     /* ── MODELO para una obra nueva (NO se muestra: está comentado). ──
        Lo que hay que pedir a Nicu por cada obra (lo que falte se deja '' y no se muestra):
        { cat:   'Industrial',            // tipo: Industrial, Logística, Oficinas, Hospital, Terciario…
