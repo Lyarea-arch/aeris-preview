@@ -77,6 +77,7 @@
     { cat: 'Deportivo', year: '', title: 'Estadio Santiago Bernabéu — ventilación de la zona VIP', place: 'Madrid',
       text: 'Ventilación de la zona VIP del Estadio Santiago Bernabéu, del Real Madrid.',
       specs: '', art: 'rect' },
+    { cat: 'Automoción', year: '2026', title: 'Gigafactoría de Automoción — conductos para climatizadores', place:'Zaragoza', text:'Fabricación de la red de conductos de chapa para los climatizadores de una gigafactoría de automoción: grandes secciones sobre estructura metálica, parte en aluminio.', specs:'5.000 m² de chapa · galvanizado · 3.000 m² de recubrimiento en aluminio', ...gallery('zaragoza', 12), home: true},
     /* ── MODELO para una obra nueva (NO se muestra: está comentado). ──
        Lo que hay que pedir a Nicu por cada obra (lo que falte se deja '' y no se muestra):
        { cat:   'Industrial',            // tipo: Industrial, Logística, Oficinas, Hospital, Terciario…
