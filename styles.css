@@ -64,7 +64,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 }
 .brand { display: flex; align-items: center; gap: 14px; }
 .brand-logo { display: block; width: 210px; height: auto; }        /* logoul întreg (subsol, portal) — build_logo.py */
-.brand-logo-short { width: auto; height: 40px; }                  /* antet: fără FACTORY, nu s-ar citi la mărimea asta */
+.brand-logo-nav { width: auto; height: 56px; }                    /* antet: logoul întreg, cu FACTORY (Ingrid, 14 dec 2026) */
 .nav-links { flex-grow: 1; display: flex; gap: 32px; font-size: 15px; color: var(--fg-dim3); white-space: nowrap; }
 .nav-links a:hover { color: #fff; }
 .nav-portal { font-size: 15px; color: var(--fg-dim3); white-space: nowrap; }
@@ -650,7 +650,7 @@ section[id] { scroll-margin-top: 72px; }
   /* nav: brand + CTA; „Acceso clientes" sigue en el hero y el footer */
   .nav { gap: 12px; padding-left: 16px; padding-right: 16px; justify-content: space-between; }
   .nav .brand { gap: 10px; }
-  .nav .brand-logo-short { height: 32px; }
+  .nav .brand-logo-nav { height: 48px; }
   .nav.nav-open .nav-menu { padding-left: 16px; padding-right: 16px; }
   .page-hero { padding: 56px 16px 40px; }
   .page-hero h1 { font-size: 40px; }
