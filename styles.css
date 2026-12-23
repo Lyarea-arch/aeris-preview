@@ -559,8 +559,8 @@ section[id] { scroll-margin-top: 72px; }
 .contact-page { align-items: stretch; }   /* el mapa crece hasta la altura de la columna de datos + foto */
 /* La columna de datos va alineada a la izquierda (la regla general de .section-split la centraba). */
 .section-split.contact-page > .contact-info { align-items: flex-start; }
-/* Foto de las naves bajo los datos de contacto (de momento, el marcador rayado de .about-photo). */
-.naves-photo { display: flex; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-top: 8px; }
+/* Foto de las naves bajo los datos de contacto. */
+.naves-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-top: 8px; }
 .map { min-height: 420px; border: 1px solid var(--line-2); border-radius: 2px; background: #FFFFFF; display: flex; overflow: hidden; }
 .map iframe { width: 100%; min-height: 420px; border: 0; display: block; }
 .map-consent { margin: auto; max-width: 380px; padding: 32px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; color: var(--fg-dim); }
